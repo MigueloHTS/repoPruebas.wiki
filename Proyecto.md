@@ -1,2 +1,1 @@
-# Proyecto
-## Bienvenido al Proyecto
+# Bienvenido al Proyecto
